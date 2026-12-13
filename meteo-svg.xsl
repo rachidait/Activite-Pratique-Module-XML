@@ -1,21 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="http://www.w3.org/2000/svg">
-<xsl:output method="xml" encoding="UTF-8" indent="yes"/>
-<xsl:template match="/">
-<svg width="900" height="520" viewBox="0 0 900 520">
-  <rect width="900" height="520" fill="white"/>
-  <text x="450" y="35" text-anchor="middle" font-family="Arial" font-size="24">Histogramme des températures</text>
-  <line x1="60" y1="430" x2="850" y2="430" stroke="black"/>
-  <line x1="60" y1="60" x2="60" y2="430" stroke="black"/>
-  <xsl:for-each select="meteo/mesure[1]/ville">
-    <xsl:variable name="x" select="80 + (position()-1)*95"/>
-    <xsl:variable name="h" select="@temperature * 10"/>
-    <rect x="{$x}" y="{430 - $h}" width="55" height="0" fill="#2196F3">
-      <animate attributeName="height" from="0" to="{$h}" dur="1.5s" fill="freeze"/>
-      <animate attributeName="y" from="430" to="{430 - $h}" dur="1.5s" fill="freeze"/>
-    </rect>
-    <text x="{$x + 27}" y="455" text-anchor="middle" font-family="Arial" font-size="12"><xsl:value-of select="@nom"/></text>
-    <text x="{$x + 27}" y="{420 - $h}" text-anchor="middle" font-family="Arial" font-size="12"><xsl:value-of select="@temperature"/>°C</text>
-  </xsl:for-each>
-</svg>
-</xsl:template></xsl:stylesheet>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="3.0">
+    <xsl:template match="/">
+        <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+            <text x="100" y="80">Temperature</text>
+            <line x1="100" y1="100" x2="100" y2="600" stroke="black" stroke-width="2"/>
+            <text x="1120" y="600">Villes</text>
+            <line x1="100" y1="600" x2="1100" y2="600" stroke="black" stroke-width="2"/>
+            <xsl:for-each select="meteo/mesure[@date='2006-01-01']/ville">
+                <xsl:variable name="pos_x" select="position()*130"/>
+                <xsl:variable name="temp" select="@temperature*10"/>
+                <text stroke="blue" x="{$pos_x}" y="650">
+                    <xsl:value-of select="@nom"/>
+                </text>
+                <rect width="10" height="{$temp}"  x="{$pos_x}" y="{600-$temp}"
+                    stroke="blue" fill="orange">
+                    <animate attributeName="height"
+                        dur="3s"
+                        from="0"
+                        to="{$temp}"></animate>
+                    <animate attributeName="y"
+                        dur="3s"
+                        from="600"
+                        to="{600-$temp}"></animate>
+                </rect>
+                <text fill="green" stroke-width="1" stroke="green" x="{$pos_x}" y="{(600-$temp)-10}">
+                    <xsl:value-of select="@temperature"/>
+                </text>
+            </xsl:for-each>
+            
+            <xsl:for-each select="meteo/mesure[@date='2006-01-01']/ville">
+                <xsl:variable name="pos_x" select="position()*130"/>
+                <xsl:variable name="temp" select="@temperature*10"/>
+                <text stroke="blue" x="{$pos_x}" y="650">
+                    <xsl:value-of select="@nom"/>
+                </text>
+                <rect width="10" height="{$temp}"  x="{$pos_x}" y="{600-$temp}"
+                    stroke="blue" fill="orange">
+                    <animate attributeName="height"
+                        dur="3s"
+                        values="0;{$temp};0"
+                        repeatCount="indefinite"></animate>
+                    <animate attributeName="y"
+                        dur="3s"
+                        from="600"
+                        values="600;{600-$temp};600"
+                        repeatCount="indefinite"></animate>
+                </rect>
+                <text fill="green" stroke-width="1" stroke="green" x="{$pos_x}" y="{(600-$temp)-10}">
+                    <xsl:value-of select="@temperature"/>
+                </text>
+            </xsl:for-each>
+        </svg>
+    </xsl:template>
+</xsl:stylesheet>
