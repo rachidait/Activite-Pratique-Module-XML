@@ -1,0 +1,6 @@
+meteo
+ ├── mesure + 
+        ├── @date
+        ├── ville +
+                 ├── @nom
+                 ├── @temperature
