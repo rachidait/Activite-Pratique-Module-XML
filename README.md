@@ -43,6 +43,11 @@ ISO (`AAAA-MM-JJ`).
 La feuille [meteo-html.xsl](meteo-html.xsl) transforme le document XML en une
 page HTML présentant les températures sous forme de tableau.
 
+<img width="347" height="614" alt="image" src="https://github.com/user-attachments/assets/c91d7e52-6410-44be-ba2f-a1fd2d306785" />
+
+
+
+
 ## 7. Transformation en histogramme SVG animé
 
 La feuille [meteo-svg.xsl](meteo-svg.xsl) génère un histogramme SVG animé
