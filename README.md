@@ -1,9 +1,9 @@
 # Activité pratique n° 3 — XML, XSLT et SVG
 
-#Description
+## Description
 Ce projet consiste à créer un document XML permettant de représenter des données météorologiques pour différentes villes, notamment les dates de mesure et les températures enregistrées.
 
-#Objectif
+## Objectif
 Mettre en pratique les notions de structuration, de validation et de transformation des documents XML à travers un exemple de données météorologiques.
 
 ## 1. Arbre XML
