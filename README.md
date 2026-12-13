@@ -51,9 +51,8 @@ page HTML présentant les températures sous forme de tableau.
 ## 7. Transformation en histogramme SVG animé
 
 La feuille [meteo-svg.xsl](meteo-svg.xsl) génère un histogramme SVG animé
-pour la première mesure du document. Ouvrir le fichier XML correspondant
-dans un navigateur qui prend en charge les transformations XSLT intégrées
-pour voir le résultat.
+pour la première mesure du document. 
 
-Les deux feuilles XSLT peuvent aussi être appliquées à l'un ou l'autre des
-documents XML, par exemple avec un processeur XSLT 1.0.
+<img width="863" height="482" alt="image" src="https://github.com/user-attachments/assets/d714c279-ddd4-4270-9407-5c55f9d4b444" />
+
+
