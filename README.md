@@ -9,11 +9,11 @@ Représentation graphique : [ArbreXML.txt](ArbreXML.txt)
 
 ```text
 meteo
-└── mesure (date)
-	├── ville (nom, temperature)
-	├── ville (nom, temperature)
-	└── ...
-```
+ ├── mesure + 
+        ├── @date
+        ├── ville +
+                 ├── @nom
+                 ├── @temperature
 
 `meteo` contient une ou plusieurs mesures. Chaque `mesure` possède une date
 et une ou plusieurs villes. Une ville est un élément vide dont le nom et la
