@@ -14,7 +14,7 @@ meteo
         ├── ville +
                  ├── @nom
                  ├── @temperature
-```text
+```
 `meteo` contient une ou plusieurs mesures. Chaque `mesure` possède une date
 et une ou plusieurs villes. Une ville est un élément vide dont le nom et la
 température sont des attributs.
