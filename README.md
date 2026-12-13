@@ -1,7 +1,10 @@
 # Activité pratique n° 3 — XML, XSLT et SVG
 
-Exemple simple de relevés de températures, avec DTD, schéma XML (XSD),
-transformations HTML et SVG animé.
+Description
+Ce projet consiste à créer un document XML permettant de représenter des données météorologiques pour différentes villes, notamment les dates de mesure et les températures enregistrées.
+
+Objectif
+Mettre en pratique les notions de structuration, de validation et de transformation des documents XML à travers un exemple de données météorologiques.
 
 ## 1. Arbre XML
 
