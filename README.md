@@ -30,6 +30,7 @@ température sont des attributs.
 ## 4–5. Schéma XML et document XML valide
 
 - Schéma : [meteo.xsd](meteo.xsd)
+- 
   <img width="523" height="429" alt="image" src="https://github.com/user-attachments/assets/c2726ffa-4f65-428a-8b7e-f210912a8717" />
 
 - Document lié au schéma : [meteo-xsd.xml](meteo-xsd.xml)
